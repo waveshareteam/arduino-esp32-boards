@@ -6,6 +6,37 @@
         {
           "name": "Waveshare ESP32 Boards",
           "architecture": "esp32",
+          "version": "0.1.3",
+          "category": "Contributed",
+          "url": "https://github.com/waveshareteam/arduino-esp32-boards/releases/download/v0.1.3/waveshare-esp32-0.1.3.zip",
+          "archiveFileName": "waveshare-esp32-0.1.3.zip",
+          "checksum": "SHA-256:132E96CA6791692AF2A5ED06A4E496EA5FB5243F1C079FAD67C3189A4A4373C6",
+          "size": "16592",
+          "boards": [
+            {
+              "name": "Waveshare ESP32-P4-WIFI6-DB Touch LCD 10.1"
+            },
+            {
+              "name": "Waveshare ESP32-P4-POE-ETH"
+            },
+            {
+              "name": "Waveshare ESP32-P4-WIFI6-DB Touch LCD 7C"
+            },
+            {
+              "name": "Waveshare ESP32-P4-WIFI6-DB"
+            },
+            {
+              "name": "Waveshare ESP32-P4-WIFI6-DB-POE-ETH"
+            },
+            {
+              "name": "Waveshare ESP32-P4-NANO-WIFI6-DB"
+            }
+          ],
+          "toolsDependencies": []
+        },
+        {
+          "name": "Waveshare ESP32 Boards",
+          "architecture": "esp32",
           "version": "0.1.2",
           "category": "Contributed",
           "url": "https://github.com/waveshareteam/arduino-esp32-boards/releases/download/v0.1.2/waveshare-esp32-0.1.2.zip",
