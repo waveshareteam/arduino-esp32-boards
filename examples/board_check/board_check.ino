@@ -5,7 +5,7 @@ void setup()
     Serial.begin(115200);
     delay(1000);
 
-    Serial.println("Waveshare ESP32-P4-WIFI6-DB Touch LCD 10.1");
+    Serial.printf("Board: %s\n", ARDUINO_BOARD);
     Serial.printf("Chip model: %s\n", ESP.getChipModel());
     Serial.printf("Chip revision: %u\n", ESP.getChipRevision());
     Serial.printf("CPU cores: %u\n", ESP.getChipCores());

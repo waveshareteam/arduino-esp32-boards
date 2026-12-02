@@ -52,6 +52,9 @@ jobs:
           export ARDUINO_DIRECTORIES_DOWNLOADS="$RUNNER_TEMP/waveshare-downloads"
           arduino-cli core install "waveshare:esp32@$VERSION" --additional-urls "$urls"
           arduino-cli compile --fqbn waveshare:esp32:waveshare_esp32_p4_wifi6_db_touch_lcd_10_1 examples/board_check
+          arduino-cli compile --fqbn waveshare:esp32:waveshare_esp32_p4_wifi6_db examples/board_check
+          arduino-cli compile --fqbn waveshare:esp32:waveshare_esp32_p4_nano_wifi6_db examples/board_check
+          arduino-cli compile --fqbn waveshare:esp32:waveshare_esp32_p4_wifi6_db_poe_eth examples/board_check
       - uses: actions/upload-artifact@v4
         with:
           name: board-package

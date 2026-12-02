@@ -8,6 +8,9 @@ Experimental Arduino Boards Manager package for Waveshare ESP32 boards. It uses 
 
 | Board | Board identifier (FQBN) |
 | --- | --- |
+| Waveshare ESP32-P4-WIFI6-DB | `waveshare:esp32:waveshare_esp32_p4_wifi6_db` |
+| Waveshare ESP32-P4-NANO-WIFI6-DB | `waveshare:esp32:waveshare_esp32_p4_nano_wifi6_db` |
+| Waveshare ESP32-P4-WIFI6-DB-POE-ETH | `waveshare:esp32:waveshare_esp32_p4_wifi6_db_poe_eth` |
 | Waveshare ESP32-P4-WIFI6-DB Touch LCD 10.1 | `waveshare:esp32:waveshare_esp32_p4_wifi6_db_touch_lcd_10_1` |
 | Waveshare ESP32-P4-WIFI6-DB Touch LCD 7C | `waveshare:esp32:waveshare_esp32_p4_wifi6_db_touch_lcd_7c` |
 | Waveshare ESP32-P4-POE-ETH | `waveshare:esp32:waveshare_p4_poe_eth` |
